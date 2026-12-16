@@ -3,17 +3,17 @@
     <linearGradient id="hmGold" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#FDE68A" />
       <stop offset="50%" stop-color="#F59E0B" />
-      <stop offset="100%" stop-color="#B45309" />
+      <stop offset="100%" stop-color="#D97706" />
     </linearGradient>
   </defs>
-  <!-- Warm Ivory Parchment Rounded Badge matching Logo v2.1 -->
-  <rect x="4" y="4" width="92" height="92" rx="18" fill="#FAF5E8" stroke="#D97706" stroke-width="5" />
+  <!-- Dark Obsidian Rounded Badge matching website theme -->
+  <rect x="4" y="4" width="92" height="92" rx="18" fill="#080B11" stroke="#F59E0B" stroke-width="5" />
   <!-- Top Ornate Flourish Accent -->
-  <path d="M20 26 H40 M60 26 H80 M50 14 L54 22 L50 28 L46 22 Z" stroke="#92400E" stroke-width="2.5" stroke-linecap="round" fill="#92400E" />
-  <path d="M32 25 C34 17, 44 17, 46 24 M68 25 C66 17, 56 17, 54 24" fill="none" stroke="#92400E" stroke-width="2.5" stroke-linecap="round" />
+  <path d="M20 26 H40 M60 26 H80 M50 14 L54 22 L50 28 L46 22 Z" stroke="#FBBF24" stroke-width="2.5" stroke-linecap="round" fill="#FBBF24" />
+  <path d="M32 25 C34 17, 44 17, 46 24 M68 25 C66 17, 56 17, 54 24" fill="none" stroke="#FBBF24" stroke-width="2.5" stroke-linecap="round" />
   <!-- Bold Serif HM Monogram -->
-  <text x="50" y="66" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="900" font-size="38" fill="url(#hmGold)" stroke="#78350F" stroke-width="1.2" letter-spacing="-1">HM</text>
+  <text x="50" y="66" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="900" font-size="38" fill="url(#hmGold)" stroke="#FDE68A" stroke-width="0.9" letter-spacing="-1">HM</text>
   <!-- Bottom Ornamental Rule -->
-  <path d="M22 78 H78" stroke="#92400E" stroke-width="2.5" stroke-linecap="round" />
-  <circle cx="50" cy="78" r="3" fill="#92400E" />
+  <path d="M22 78 H78" stroke="#FBBF24" stroke-width="2.5" stroke-linecap="round" />
+  <circle cx="50" cy="78" r="3" fill="#FBBF24" />
 </svg>
