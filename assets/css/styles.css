@@ -310,7 +310,7 @@ img {
 .brand-link:hover,
 .drawer-brand:hover {
   transform: translateY(-1px);
-  filter: drop-shadow(0 0 8px rgba(251, 191, 36, 0.35));
+  opacity: 0.92;
 }
 
 .brand-logo {
