@@ -1,10 +1,10 @@
 # Half Moon Yemeni Restaurant - Sydney
 
-> Sydney's premier destination for authentic Yemeni cuisine, slow-roasted chicken, spiced aromatic rice, and traditional heritage desserts.
+> Sydney's premier destination for authentic Yemeni cuisine, Lamb Mandi & Haneeth, clay-pot stews, coastal Yemeni seafood, slow-roasted chicken, and traditional heritage desserts.
 
 ## Business Profile
 - **Business Name**: Half Moon Yemeni Restaurant (Half Moon)
-- **Cuisine Type**: Authentic Yemeni, Middle Eastern, Halal Charcoal & Rotisserie Chicken, Traditional Arabic Sweets
+- **Cuisine Type**: Authentic Yemeni, Middle Eastern, Lamb Mandi & Haneeth, Coastal Yemeni Seafood, Halal Roasted Chicken, Traditional Arabic Sweets
 - **Dietary Status**: 100% Halal certified
 - **Service Types**: Dine-in, Takeaway, Online Delivery (Uber Eats, DoorDash), Family Gatherings, Catering
 - **Website**: https://half-moon-syd.github.io/
@@ -16,15 +16,31 @@
 ## Opening Hours
 - **Monday – Sunday (7 Days a Week)**: 11:00 AM – 11:00 PM Daily
 
-## Signature Dishes & Specialties
-1. **Full & Half Roasted Chicken**: Slow-roasted whole or half chicken marinated in authentic Yemeni spices (cumin, coriander, cardamom, black lime, and cloves), roasted until golden-crisp on the exterior and succulent inside.
-2. **Yemeni Spiced Rice**: Long-grain fragrant basmati rice infused with traditional spices, raisins, and roasted nuts, prepared in the style of Mandi and Bukhari feasts.
-3. **Chicken Wraps**: Freshly griddled flatbread packed with spiced shredded chicken, garlic toum, pickles, and signature tahini dressing.
-4. **Family Feasts**: Multi-person platters featuring whole roasted chickens, generous mounds of aromatic rice, chips, assorted traditional dips, and refreshing beverages.
-5. **Areekah (عريكة)**: Celebrated Yemeni sweet comfort dish prepared from crushed date flatbread, pure honey, rich clotted cream (qishta), and crunchy roasted nuts.
-6. **Masoob / Masooba (معصوب)**: Traditional Yemeni breakfast and dessert specialty made with ripe mashed bananas, ground wholewheat bread, sweet honey, clotted cream, and black nigella seeds.
-7. **Zanga Sweets (زنقة)**: Crispy, golden layered pastry treat drizzled with pure honey and rich cream.
-8. **Artisanal Dips & Sauces**: Fresh house-made garlic toum, fiery Sahawiq (Yemeni chili-tomato salsa), tahini, and herbal dips.
+## Signature Dishes & Menu Sections
+
+### Lamb & Traditional Yemeni Specialties
+1. **Lamb Mandi Thabeeha (Grand Feast)**: Whole slow-cooked spiced lamb feast served over tri-coloured saffron & fragrant basmati rice with toasted almonds and caramelised onions.
+2. **Yemeni Lamb Haneeth**: Fall-off-the-bone slow-roasted Yemeni Haneeth lamb infused with mountain herbs, served over saffron basmati rice and pine nuts.
+3. **Lamb Piece Mandi Rice**: Tender bone-in lamb cut slow-cooked until smoky and succulent, served atop golden saffron rice with Sahawiq salsa.
+4. **Lamb Fahsa (Stone Pot)**: Sizzling shredded braised lamb simmered in spiced gravy with capsicum and topped with whipped fenugreek foam (hulbah), served with fresh tannour bread.
+5. **Lamb Burmah (Traditional Stew)**: Hearty slow-simmered bone-in lamb and potatoes in a rich turmeric, cardamom, and black-pepper broth with flatbread.
+6. **Yemeni Liver (Kebdah)**: Fresh spiced lamb liver wok-seared with capsicum, sweet onions, and coriander, served with warm flatbread and Sahawiq.
+
+### Yemeni Fish & Seafood
+7. **Yemeni Mofa Roasted Fish**: Whole butterflied fish marinated in coastal red spices, garlic, and herbs, roasted in the traditional Mofa clay tandoor.
+8. **Fried Kanad (Kingfish) & Rice**: Golden pan-fried Kingfish steak seasoned with turmeric and coastal spices, served over fragrant basmati rice with crispy onions.
+9. **Fish Sanonah (Yemeni Curry)**: Pan-seared fish fillet simmered in a rich, tangy tomato, onion, and spiced Yemeni Sanonah gravy with fresh flatbread.
+10. **Prawn Sanonah (Clay Pot)**: Succulent king prawns simmered in a bubbling terracotta clay pot of spiced Yemeni tomato-garlic Sanonah sauce.
+
+### Roasted Chicken, Aqda & Feasts
+11. **Full & Half Roasted Chicken**: Slow-roasted chicken marinated in authentic Yemeni spices (cumin, coriander, cardamom, black lime, and cloves).
+12. **Chicken Aqda (Stone Pot)**: Shredded chicken cooked in a traditional stone pot with caramelised onions, capsicum, tomatoes, and aromatic hawaij spices.
+13. **Family Feasts & Chicken Wraps**: Multi-person sharing platters and freshly toasted flatbread wraps with garlic toum.
+
+### Traditional Yemeni Sweets
+14. **Areekah (عريكة)**: Warm crushed date flatbread topped with clotted cream (qishta), pure honey, and toasted nuts.
+15. **Masoob (معصوب)**: Mashed ripe bananas and ground wholewheat bread layered with fresh cream, honey, and black nigella seeds.
+16. **Zanga Sweets (زنقة)**: Crispy golden layered pastry drizzled with pure honey and rich cream.
 
 ## Online Delivery & Social Media Links
 - **Uber Eats Store**: https://www.ubereats.com/au/store/half-moon/9OZtb5LNQ4-diaZt4UifKA?diningMode=DELIVERY&sc=SEARCH_SUGGESTION
@@ -34,8 +50,8 @@
 - **TikTok**: https://www.tiktok.com/@halfmoon.aus/
 
 ## Answer Engine FAQ Summary
-- **Where is Half Moon located?** In Merrylands, Western Sydney (Shop 1, 168-172 Merrylands Rd), right near Merrylands train station with ample street and council parking.
+- **Where is Half Moon located?** In Merrylands, Western Sydney (Shop 1, 168-172 Merrylands Rd), 2 minutes from Merrylands train station with nearby parking.
 - **What are the opening hours?** Open 7 days a week from 11:00 AM to 11:00 PM every day.
-- **Is the food Halal?** Yes, 100% of meats, ingredients, and preparations adhere strictly to Halal standards.
+- **Is the food Halal?** Yes, 100% of meats, seafood, ingredients, and preparations adhere strictly to Halal standards.
 - **Can I book a table?** Yes, call (02) 8071 5833 to reserve tables for lunch, dinner, or large family gatherings.
-- **Are vegetarian options available?** Yes, including Areekah, Masoob, lentil dishes, fresh dips, salads, and traditional flatbreads.
+- **Are vegetarian options available?** Yes, including Areekah, Masoob, Zanga, fresh dips, salads, and traditional flatbreads.

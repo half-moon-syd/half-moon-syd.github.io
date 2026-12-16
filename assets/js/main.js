@@ -73,6 +73,7 @@ function initLiveHoursStatus() {
    ========================================================================== */
 function initMenuFilter() {
   const tabs = document.querySelectorAll('.menu-tab-btn');
+  const sections = document.querySelectorAll('.menu-category-section');
   const items = document.querySelectorAll('.menu-card');
 
   if (!tabs.length || !items.length) return;
@@ -89,7 +90,17 @@ function initMenuFilter() {
       tab.classList.add('active');
       tab.setAttribute('aria-selected', 'true');
 
-      // Filter cards
+      // Toggle category sections when sections are grouped
+      sections.forEach(section => {
+        const secCategory = section.getAttribute('data-section-category');
+        if (category === 'all' || secCategory === category) {
+          section.style.display = 'block';
+        } else {
+          section.style.display = 'none';
+        }
+      });
+
+      // Filter individual cards
       items.forEach(card => {
         const itemCategory = card.getAttribute('data-category');
         if (category === 'all' || itemCategory === category) {

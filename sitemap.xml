@@ -3,13 +3,28 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://half-moon-syd.github.io/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
     <image:image>
       <image:loc>https://half-moon-syd.github.io/DoorDashWebP/Header%20Cover%20Page.webp</image:loc>
       <image:title>Half Moon Yemeni Restaurant Sydney - Authentic Halal Yemeni Cuisine</image:title>
-      <image:caption>Signature slow-roasted chicken and traditional spiced mandi rice at Half Moon Merrylands</image:caption>
+      <image:caption>Signature slow-roasted chicken, lamb mandi, and traditional Yemeni dining at Half Moon Merrylands</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://half-moon-syd.github.io/Lamb%20&amp;%20Fish/Lamb%20Mandi%20Top%20View%20or%20Thabeeha.webp</image:loc>
+      <image:title>Lamb Mandi Thabeeha Feast</image:title>
+      <image:caption>Whole spiced slow-cooked lamb served over fragrant saffron basmati rice</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://half-moon-syd.github.io/Lamb%20&amp;%20Fish/Yemeni%20Haneeth%20Lamb%20with%20Rice%202.webp</image:loc>
+      <image:title>Yemeni Lamb Haneeth with Rice</image:title>
+      <image:caption>Fall-off-the-bone slow-roasted Yemeni Haneeth lamb with saffron basmati rice</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://half-moon-syd.github.io/Lamb%20&amp;%20Fish/Fish%20Mofa%20without%20fish.webp</image:loc>
+      <image:title>Yemeni Mofa Roasted Fish</image:title>
+      <image:caption>Whole butterflied fish marinated in coastal Yemeni spices and roasted in the clay tandoor</image:caption>
     </image:image>
     <image:image>
       <image:loc>https://half-moon-syd.github.io/DoorDashWebP/Full%20Roasted%20Chicken.webp</image:loc>
@@ -29,7 +44,7 @@
   </url>
   <url>
     <loc>https://half-moon-syd.github.io/privacy-policy.html</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
