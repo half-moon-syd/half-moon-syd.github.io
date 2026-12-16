@@ -2,7 +2,7 @@
  * Half Moon Yemeni Restaurant - Interactive Features
  * Location: Shop 1, 168-172 Merrylands Road, Merrylands NSW 2160, Sydney
  * Features:
- * - Live Opening Hours Indicator (Sydney Timezone Aware - 11:00 AM to 11:00 PM Daily)
+ * - Live Opening Hours Indicator (Sydney Timezone Aware - 12:00 PM to 11:00 PM Daily)
  * - Accessible Menu Category Filter (with mobile horizontal scroll)
  * - Mobile Navigation Drawer Toggle
  * - Mobile Delivery Platform Modal (Uber Eats & DoorDash)
@@ -17,7 +17,7 @@ document.addEventListener('DOMContentLoaded', () => {
 });
 
 /* ==========================================================================
-   1. LIVE OPEN / CLOSED STATUS (SYDNEY LOCAL TIME - 11 AM TO 11 PM DAILY)
+   1. LIVE OPEN / CLOSED STATUS (SYDNEY LOCAL TIME - 12 PM TO 11 PM DAILY)
    ========================================================================== */
 function initLiveHoursStatus() {
   const statusContainer = document.getElementById('live-status-pill');
@@ -34,8 +34,8 @@ function initLiveHoursStatus() {
       const minutes = sydneyDate.getMinutes();
       const currentDecimalTime = hours + minutes / 60;
 
-      // Trading Schedule: 11:00 AM to 11:00 PM every single day (Monday to Sunday)
-      const openTime = 11.0;
+      // Trading Schedule: 12:00 PM to 11:00 PM every single day (Monday to Sunday)
+      const openTime = 12.0;
       const closeTime = 23.0; // 11:00 PM
       const closeTimeLabel = "11:00 PM";
 
@@ -46,13 +46,13 @@ function initLiveHoursStatus() {
           <span class="status-dot" aria-hidden="true"></span>
           <span>Open Now</span>
         `;
-        statusContainer.setAttribute('title', 'Half Moon is open today 11:00 AM – 11:00 PM');
+        statusContainer.setAttribute('title', 'Half Moon is open today 12:00 PM – 11:00 PM');
       } else {
         statusContainer.innerHTML = `
           <span class="status-dot closed" aria-hidden="true"></span>
           <span>Closed</span>
         `;
-        statusContainer.setAttribute('title', 'Half Moon opens at 11:00 AM');
+        statusContainer.setAttribute('title', 'Half Moon opens at 12:00 PM');
       }
     } catch (e) {
       console.warn('Status calculator fallback:', e);
